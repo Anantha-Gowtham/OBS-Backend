@@ -4,7 +4,6 @@ import PageTransition from '../components/PageTransition';
 import { useAuth } from '../contexts/AuthContext';
 import { CircularProgress, Box } from '@mui/material';
 
-import TestPage from '../pages/TestPage';
 import LandingPage from '../pages/LandingPage';
 import OBSServicesPage from '../pages/OBSServicesPage';
 
@@ -214,9 +213,6 @@ const AppRoutes = () => {
         <Route path="profile" element={<UserProfile />} />
         <Route path="" element={<Navigate to="/user/dashboard" replace />} />
       </Route>
-
-      {/* Test route */}
-      <Route path="/test" element={<TestPage />} />
 
       {/* OBS Services */}
       <Route path="/services" element={<OBSServicesPage />} />
